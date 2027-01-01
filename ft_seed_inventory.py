@@ -1,0 +1,9 @@
+def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
+    if (unit == "packets"):
+        print(f"{seed_type.capitalize()} seeds: {quantity} available")
+    elif (unit == "grams"):
+        print(f"{seed_type.capitalize()} seeds: {quantity} total")
+    elif (unit == "area"):
+        print(f"{seed_type.capitalize()} covers {quantity} meters")
+    else:
+        print("Unkown unit type")
